@@ -1,6 +1,5 @@
-- 🌱 Maximilian, 21
-- 🔭 I’m currently working on Nothing :(
-- 📫 How to reach me: Discord @ Maximilian#7777
+- 🌱 Maximilian, 24
+- 🔭 I’m currently working on DartMatic.de and ProjektManager.one
 <!--
 **ValueOG/ValueOG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 ### Hi there 👋
